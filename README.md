@@ -5,6 +5,9 @@
 [夸克英语笔记](https://www.ncego.com/)（分册课程 → 单词表 → 课文 → 练习），
 并用 Kotlin + Jetpack Compose 重做成手机端的完整学习闭环。
 
+> **直接安装**：到 [Releases](https://github.com/maxco1919/NCE-Reader/releases) 下载
+> `nce-reader-v1.0.0-debug.apk`，手机允许「安装未知来源应用」后即可安装（Android 7.0+）。
+
 ---
 
 ## 一、功能清单
