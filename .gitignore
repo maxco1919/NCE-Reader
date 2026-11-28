@@ -1,0 +1,21 @@
+*.iml
+.gradle/
+local.properties
+.idea/
+.DS_Store
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# 构建产物（APK 不入库，改为发布到 GitHub Release）
+*.apk
+*.aab
+
+# 课程数据抓取缓存
+.cache_course_data/
+
+# 编辑器 / 日志
+.vscode/
+*.log
